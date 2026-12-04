@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felipe Waller · Portfólio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confiante, de estúdio gráfico — um aluno mostrando peças prontas para impressão
+   IDEA: a "prova de gráfica" — cada peça aparece com marcas de corte, medida e etiqueta de arquivo
+   PICTURE: colagem das peças reais (post, e-mail, banner) sobre a mesa de prova, com marcas de corte
+   COLOUR and TYPE: branco + tinta preta, azul elétrico #2448ff dominante nos campos, laranja #ff6b1a como corte; Archivo
+   LAYOUT: barra de navegação, herói com nome à esquerda e colagem grande, faixa azul "sobre", projetos em fichas técnicas */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#111216,#eef0f4);--mute:light-dark(#5b5f6b,#a3a8b4);--line:light-dark(#dfe1e6,#2a2e37);--blue:#2448ff;--blue-ink:#ffffff;--org:#ff6b1a;--card:light-dark(#f4f5f7,#171a20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.05;text-wrap:balance;font-weight:800}
+h2{font-size:clamp(32px,4.4vw,48px)}
+p{margin:0 0 1em;max-width:66ch}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(36px,5vw,80px) max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 max(5vw,16px);min-height:64px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:20px;text-decoration:none;display:inline-block;line-height:44px}
+.logo span{color:var(--blue)}
+.nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;text-decoration:none;font-weight:600;border-radius:999px}
+.nav ul a:hover,.nav ul a:focus-visible{background:var(--card);outline:none}
+.nav ul a:focus-visible{box-shadow:0 0 0 2px var(--blue)}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#inicio">Felipe <span>Waller</span></a>
+    <nav aria-label="Seções"><ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:center}
+.kick{font-weight:600;color:var(--mute);margin-bottom:14px}
+.hero h1{font-size:clamp(46px,7.4vw,96px);letter-spacing:-.02em;font-weight:900}
+.hero h1 span{color:var(--blue)}
+.hero .lede{font-size:clamp(17px,1.5vw,20px);margin-top:22px;color:var(--mute)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
+.btn.p{background:var(--blue);border-color:var(--blue);color:var(--blue-ink)}
+.btn:focus-visible{outline:3px solid var(--org);outline-offset:3px}
+.table{position:relative;aspect-ratio:1/0.92;background:var(--card);border:1px solid var(--line)}
+.table figure{position:absolute;margin:0;box-shadow:0 18px 40px -18px rgba(0,0,0,.45);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.table img{width:100%;height:auto}
+.t1{left:7%;top:9%;width:47%;transform:rotate(-4deg)}
+.t2{left:58%;top:6%;width:31%;transform:rotate(3deg)}
+.t3{left:13%;top:66%;width:76%;transform:rotate(-1deg)}
+.table:hover .t1{transform:rotate(-2deg) translateY(-6px)}.table:hover .t2{transform:rotate(1deg) translateY(-6px)}
+.crop::before,.crop::after{content:"";position:absolute;width:18px;height:18px;border:solid var(--org);pointer-events:none}
+.crop::before{left:-10px;top:-10px;border-width:2px 0 0 2px}
+.crop::after{right:-10px;bottom:-10px;border-width:0 2px 2px 0}
+.tag{position:absolute;right:14px;bottom:10px;font-size:13px;color:var(--mute);font-weight:500}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <p class="kick">Portfólio 2026 · Qualificação Profissional Senac</p>
+      <h1>Felipe <span>Waller</span></h1>
+      <p class="lede">Peças produzidas durante a Qualificação Profissional em multimídia: post para Instagram, e-mail marketing, banner para site e vídeo curto. Cada projeto traz a proposta, o objetivo, as ferramentas usadas e o que aprendi na produção.</p>
+      <div class="cta">
+        <a class="btn p" href="#projetos">Ver projetos</a>
+        <a class="btn" href="#sobre">Sobre mim</a>
+      </div>
+    </div>
+    <div class="table" aria-label="Colagem das peças do portfólio">
+      <figure class="t1 crop"><img src="img/post-sm.jpg" alt="Post de Instagram da campanha de Halloween do Burger King"></figure>
+      <figure class="t2 crop"><img src="img/email2-sm.jpg" alt="E-mail marketing dos 20 anos do Roblox"></figure>
+      <figure class="t3 crop"><img src="img/banner.jpg" alt="Banner de site da campanha de Halloween do Burger King"></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{background:var(--blue);color:#fff}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,80px)}
+.about p{color:#e6eaff;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0;padding:0;list-style:none}
+.chips li{border:1.5px solid rgba(255,255,255,.55);padding:6px 14px;border-radius:999px;font-weight:600;font-size:15px}
+.about h3{font-size:20px;margin:26px 0 10px}
+@media(max-width:760px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="sobre">
+  <div class="wrap">
+    <h2>Sobre mim</h2>
+    <div>
+      <p>Sou aluno da Qualificação Profissional em multimídia do Senac. Neste ano trabalhei com peças para redes sociais, e-mail marketing, banners para site e vídeos curtos, sempre a partir de um briefing com marca, público e objetivo definidos.</p>
+      <p>Antes de abrir o programa, defino quem vai ver a peça, em qual canal ela vai aparecer e qual ação a pessoa deve tomar depois. As escolhas de layout, cor e texto partem dessas respostas.</p>
+      <h3>Áreas de interesse</h3>
+      <ul class="chips">
+        <li>Design gráfico</li><li>Publicidade</li><li>Marketing digital</li><li>Edição de vídeo</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.projects .head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,48px)}
+.projects .head p{color:var(--mute);margin:0}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,4vw,56px);padding:clamp(28px,4vw,48px) 0;border-top:2px solid var(--ink)}
+.proj+.proj{margin-top:24px}
+.meta{font-size:14px;color:var(--mute);font-weight:600;margin-bottom:10px}
+.proj h3{font-size:clamp(28px,3.2vw,40px);margin-bottom:18px}
+dl{margin:0;display:grid;gap:14px}
+dt{font-weight:800;font-size:15px}
+dd{margin:2px 0 0;color:var(--mute);max-width:60ch}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.tools span{background:var(--card);border:1px solid var(--line);padding:3px 10px;font-size:14px;font-weight:600;color:var(--ink)}
+.gal{display:grid;gap:18px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-content:start}
+.gal.one{grid-template-columns:minmax(0,1fr)}
+.piece{margin:0;background:var(--card);border:1px solid var(--line);padding:16px}
+.piece.wide{grid-column:1/-1}
+.piece button{all:unset;cursor:zoom-in;display:block;position:relative;width:100%}
+.piece button:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.piece img{width:100%;height:auto;box-shadow:0 10px 28px -14px rgba(0,0,0,.5)}
+.one .piece img{max-width:420px;margin:0 auto}
+figcaption{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:14px;margin-top:12px}
+figcaption b{font-weight:700}figcaption span{color:var(--mute);white-space:nowrap}
+@media(max-width:860px){.proj{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.gal{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band projects" id="projetos">
+  <div class="wrap">
+    <div class="head">
+      <h2>Projetos</h2>
+      <p>Clique em uma peça para ver em tamanho grande.</p>
+    </div>
+
+    <article class="proj" id="halloween-bk">
+      <div>
+        <p class="meta">Campanha publicitária · Outubro de 2026</p>
+        <h3>Campanha de Halloween do Burger King</h3>
+        <dl>
+          <dt>Proposta</dt>
+          <dd>Criar uma campanha digital completa para o Halloween do Burger King: quem for fantasiado a uma loja no dia 31 de outubro ganha o segundo Whopper.</dd>
+          <dt>Objetivo</dt>
+          <dd>Vender 50% mais Whopper do que no mês anterior, usando uma ação simples de entender e fácil de compartilhar.</dd>
+          <dt>Peças</dt>
+          <dd>Post para Instagram, e-mail marketing e banner para site, todos com a mesma identidade: marrom escuro, laranja da marca, silhuetas de árvores, morcegos e o Whopper como herói.</dd>
+          <dt>Ferramentas</dt>
+          <dd class="tools"><span>Adobe Photoshop</span><span>Adobe Illustrator</span></dd>
+          <dt>O que aprendi</dt>
+          <dd>Adaptar uma mesma ideia a formatos diferentes (quadrado, vertical e horizontal), montar hierarquia de leitura com títulos grandes, criar chamadas para ação claras e manter a identidade visual de uma marca real.</dd>
+        </dl>
+      </div>
+      <div class="gal">
+        <figure class="piece wide"><button data-src="img/banner.jpg" aria-label="Ampliar banner de site"><img src="img/banner.jpg" alt="Banner de site: dia 31 de outubro, vestiu a fantasia? O 2º Whopper é grátis!" loading="lazy"></button><figcaption><b>Banner para site</b><span>1200 × 400</span></figcaption></figure>
+        <figure class="piece"><button data-src="img/post.jpg" aria-label="Ampliar post de Instagram"><img src="img/post-sm.jpg" alt="Post de Instagram: Halloween no BK, venha fantasiado e o segundo Whopper sai de graça" loading="lazy"></button><figcaption><b>Post para Instagram</b><span>1080 × 1080</span></figcaption></figure>
+        <figure class="piece"><button data-src="img/email.jpg" aria-label="Ampliar e-mail marketing"><img src="img/email-sm.jpg" alt="E-mail marketing da campanha de Halloween do Burger King" loading="lazy"></button><figcaption><b>E-mail marketing</b><span>700 × 1200</span></figcaption></figure>
+      </div>
+    </article>
+
+    <article class="proj" id="roblox-20">
+      <div>
+        <p class="meta">E-mail marketing · 2026</p>
+        <h3>Roblox 20 anos: premiados do ano</h3>
+        <dl>
+          <dt>Proposta</dt>
+          <dd>Criar um e-mail marketing que comemora os 20 anos do Roblox e apresenta os jogos vencedores de três categorias de premiação: Rivals, 99 Nights in the Forest e Doors.</dd>
+          <dt>Objetivo</dt>
+          <dd>Levar o jogador de volta para a plataforma com uma abertura comemorativa, uma faixa para cada jogo premiado e botões diretos para jogar e baixar o app.</dd>
+          <dt>Ferramentas</dt>
+          <dd class="tools"><span>Adobe Photoshop</span></dd>
+          <dt>O que aprendi</dt>
+          <dd>Montar um e-mail em blocos que se repetem com o mesmo layout, organizar a leitura de cima para baixo e seguir a identidade visual de uma marca de games, com cores vivas, contraste alto e tipografia forte.</dd>
+        </dl>
+      </div>
+      <div class="gal one">
+        <figure class="piece"><button data-src="img/email2.jpg" aria-label="Ampliar e-mail marketing do Roblox"><img src="img/email2-sm.jpg" alt="E-mail marketing: Roblox 20 anos, com os vencedores Rivals, 99 Nights in the Forest e Doors" loading="lazy"></button><figcaption><b>E-mail marketing</b><span>700 × 1200</span></figcaption></figure>
+      </div>
+    </article>
+
+    <style>
+    .vid{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;aspect-ratio:9/16;max-width:320px;margin:0 auto;text-decoration:none;color:#fff;background:radial-gradient(120% 80% at 50% 20%,#3a5bff 0%,#1530c9 45%,#0b1240 100%);border-radius:28px;border:8px solid #111216;box-shadow:0 24px 50px -20px rgba(0,0,0,.6);padding:24px;text-align:center;transition:transform .3s}
+    .vid:hover{transform:translateY(-4px)}
+    .vid:focus-visible{outline:3px solid var(--org);outline-offset:4px}
+    .play{width:84px;height:84px;border-radius:50%;background:#ff3b1f;display:grid;place-items:center;box-shadow:0 0 0 10px rgba(255,255,255,.12)}
+    .play::after{content:"";border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent #fff;margin-left:6px}
+    .vid-frame{aspect-ratio:9/16;max-width:320px;margin:0 auto;border-radius:24px;overflow:hidden;border:8px solid #111216;background:#000;box-shadow:0 24px 50px -20px rgba(0,0,0,.6)}
+    .vid-frame iframe{width:100%;height:100%;border:0;display:block}
+    .vid b{font-size:22px;line-height:1.2}
+    .vid small{font-size:14px;opacity:.85}
+    </style>
+    <article class="proj" id="video-roblox">
+      <div>
+        <p class="meta">Vídeo curto · 2026</p>
+        <h3>Vídeo promocional de jogo no Roblox</h3>
+        <dl>
+          <dt>Proposta</dt>
+          <dd>Produzir um vídeo curto vertical que promove um jogo na plataforma Roblox, com clima descontraído e linguagem adequada ao público infantojuvenil.</dd>
+          <dt>Objetivo</dt>
+          <dd>Mesmo com o tom leve, o vídeo é uma peça promocional: precisa prender a atenção nos primeiros segundos e fazer quem assiste querer abrir o jogo.</dd>
+          <dt>Recursos usados</dt>
+          <dd>Formato de vídeo curto, gancho de atenção na abertura, legendas animadas, efeitos sonoros e elementos de trend, que são a linguagem que esse público já consome nas redes.</dd>
+          <dt>Ferramentas</dt>
+          <dd class="tools"><span>CapCut</span></dd>
+          <dt>O que aprendi</dt>
+          <dd>Editar com ritmo de vídeo curto, sincronizar cortes, legendas e sons, e adaptar o tom da comunicação ao público sem perder o objetivo de venda.</dd>
+        </dl>
+      </div>
+      <div class="gal one">
+        <figure class="piece">
+          <div class="vid-frame"><iframe src="https://www.youtube.com/embed/lsZV1Qd5VVk" title="Vídeo promocional de jogo no Roblox" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+          <figcaption><b>Vídeo curto vertical</b><a href="https://youtube.com/shorts/lsZV1Qd5VVk" target="_blank" rel="noopener">Abrir no YouTube</a></figcaption>
+        </figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+.skills{background:var(--card);border-top:1px solid var(--line)}
+.grid3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px}
+.sk{background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--blue);padding:24px}
+.sk:nth-child(even){border-top-color:var(--org)}
+.sk h3{font-size:20px;margin-bottom:10px}
+.sk p{color:var(--mute);margin:0}
+@media(max-width:700px){.grid3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band skills" id="habilidades">
+  <div class="wrap">
+    <h2>Habilidades desenvolvidas</h2>
+    <div class="grid3">
+      <div class="sk"><h3>Composição visual</h3><p>Hierarquia de títulos, contraste, uso das cores da marca e o produto como destaque da peça.</p></div>
+      <div class="sk"><h3>Peças para cada canal</h3><p>Post, e-mail, banner e vídeo com medidas e leitura pensadas para o lugar onde cada um vai aparecer.</p></div>
+      <div class="sk"><h3>Edição de vídeo</h3><p>Cortes com ritmo, legendas animadas, efeitos sonoros e gancho de abertura para vídeos curtos.</p></div>
+      <div class="sk"><h3>Ferramentas</h3><p>Photoshop para montagem e tratamento de imagem, Illustrator para layout e tipografia, CapCut para edição de vídeo.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{padding:36px max(5vw,16px);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;color:var(--mute);font-size:14px}
+footer img{height:34px;width:auto}
+footer a{font-weight:700;color:var(--ink)}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Felipe Waller · Portfólio da Qualificação Profissional</span>
+    <img src="img/senac.webp" alt="Senac">
+    <a href="#inicio">Voltar ao topo ↑</a>
+  </div>
+</footer>
+
+<style>
+.lb{position:fixed;inset:0;z-index:50;background:rgba(8,9,12,.92);display:none;align-items:center;justify-content:center;padding:56px 16px 16px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.lb button{position:absolute;top:8px;right:8px;min-width:44px;min-height:44px;background:#fff;color:#111;border:0;font:700 16px Archivo,sans-serif;padding:0 16px;cursor:pointer}
+.lb button:focus-visible{outline:3px solid var(--org)}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Peça ampliada">
+  <button id="lbx">Fechar ✕</button>
+  <img id="lbi" alt="">
+</div>
+
+<script>
+{
+  const lb=document.getElementById('lb'),img=document.getElementById('lbi'),x=document.getElementById('lbx');
+  let last=null;
+  const open=b=>{last=b;img.src=b.dataset.src;img.alt=b.querySelector('img').alt;lb.classList.add('on');x.focus()};
+  const close=()=>{lb.classList.remove('on');img.removeAttribute('src');if(last)last.focus()};
+  document.querySelectorAll('.piece button').forEach(b=>b.addEventListener('click',()=>open(b)));
+  x.addEventListener('click',close);
+  lb.addEventListener('click',e=>{if(e.target===lb)close()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('on'))close()});
+}
+</script>
+</body>
+</html>
